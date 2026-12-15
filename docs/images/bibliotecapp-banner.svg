@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="245" viewBox="0 0 1200 245" role="img" aria-labelledby="title desc">
+<title id="title">BibliotecAPP 1.0.0</title><desc id="desc">Your books, your community, your own server.</desc>
+<rect width="1200" height="245" rx="25" fill="#19362d"/>
+<path d="M0 197 Q320 150 600 204 T1200 182 V245 H0Z" fill="#214537"/>
+<g transform="translate(73 60)" fill="none" stroke="#e6eee4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M64 20 C45 6 22 5 5 13 V101 C25 95 47 98 64 111 C81 98 103 95 123 101 V13 C106 5 83 6 64 20 V111"/>
+<path d="M18 29 Q36 25 51 35 M18 48 Q36 44 51 54 M77 35 Q92 25 110 29 M77 54 Q92 44 110 48" stroke="#a6c5a5" stroke-width="4"/>
+</g><text x="240" y="105" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="700">BibliotecAPP</text>
+<text x="243" y="151" fill="#d4e5d4" font-family="Arial,sans-serif" font-size="27">Your books, your community, your own server.</text>
+<rect x="1017" y="44" width="123" height="39" rx="19" fill="#e6eee4"/><text x="1078.5" y="70" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#19362d">v1.0.0</text>
+<text x="244" y="194" font-family="Arial,sans-serif" font-size="19" fill="#a6c5a5">ISBN scanning · Physical book loans · Self-hosted · PWA</text></svg>

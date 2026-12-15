@@ -1,0 +1,8 @@
+# BibliotecAPP — descargas de APK oficiales. No generar índices de directorio.
+Options -Indexes
+AddType application/vnd.android.package-archive .apk
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Cache-Control "no-store, max-age=0"
+  Header always set Content-Disposition "attachment"
+</IfModule>

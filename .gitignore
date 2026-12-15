@@ -1,0 +1,46 @@
+# Actual operator configuration & personal data
+/config.php
+**/config.php
+.env
+.env.*
+!.env.example
+/vendor/
+/private/
+/uploads/
+/storage/
+/data/
+/backups/
+*.sql.gz
+*.sql.zip
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+/var/
+# APK, keystores, signing material, local domain association
+/public/downloads/*
+!/public/downloads/.htaccess
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+/public/.well-known/assetlinks.json
+/android/.gradle/
+/android/build/
+/android/app/build/
+# Tool/editor caches
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+.idea/
+.vscode/
+.coverage
